@@ -1,0 +1,11 @@
+{
+  "name": "kasaman/kasaman",
+  "description": "KasAman - Pusat Kendali Arus Kas Pribadi (PHP + SQLite/MySQL)",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-mbstring": "*",
+    "ext-json": "*"
+  }
+}
